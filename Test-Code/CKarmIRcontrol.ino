@@ -1,4 +1,9 @@
 // CKarmIRcontrol
+// IR Receiver on pin 8, Arduino UNO / Nano
+// Arduino IDE v2.3.11
+// 2026_1202, FZ
+
+// Install: ArduinoIDE > Library Manager > IRremote by shirriff, ArminJo
 
 #include <IRremote.hpp>
 #include <Servo.h>
